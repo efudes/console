@@ -1,0 +1,19 @@
+{
+  "name": "efudes console",
+  "short_name": "efudes",
+  "description": "A self-hosted sysadmin console and personal start page — single-file, no backend, no tracking.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0c",
+  "theme_color": "#0a0a0c",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' fill='%230a0a0c'/%3E%3Ccircle cx='90' cy='90' r='66' fill='none' stroke='%239b2020' stroke-width='10'/%3E%3Ccircle cx='90' cy='90' r='22' fill='%23c83838'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
